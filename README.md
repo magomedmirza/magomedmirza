@@ -1,93 +1,71 @@
-# 👋 Hi, I'm Muhammad Mirza
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&pause=1000&center=true&vCenter=true&width=600&lines=Fullstack+Developer;Laravel+%7C+PHP+%7C+Flutter;Open+Source+Enthusiast;Always+Learning+New+Things" alt="Typing SVG" />
-</p>
+# Muhammad Mirza
 
-<p align="center">
-  <a href="https://github.com/magomedmirza">
-    <img src="https://img.shields.io/github/followers/magomedmirza?label=Followers&style=for-the-badge" />
-  </a>
-  <a href="https://github.com/magomedmirza?tab=repositories">
-    <img src="https://img.shields.io/badge/Projects-View-blue?style=for-the-badge" />
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=magomedmirza&style=for-the-badge" />
-</p>
+**Fullstack Developer**
+
+Laravel · PHP · Flutter · REST API
+
+[LinkedIn](https://www.linkedin.com/in/mirzha99/) · [Instagram](https://www.instagram.com/mirza0799/) · [Facebook](https://www.facebook.com/zha30) · [GitHub](https://github.com/magomedmirza)
+
+</div>
 
 ---
 
-## 🚀 About Me
+## About
 
-I'm a **Fullstack Developer** from **Indonesia** 🇮🇩 who enjoys building modern web applications, mobile apps, and exploring AI technologies.
+I'm a fullstack developer based in Indonesia. I build modern web applications with Laravel, cross-platform mobile apps with Flutter, and enjoy working close to the metal with Linux, Docker, and cloud infrastructure.
 
-### 💻 Currently focusing on
-
-- 🌐 Laravel & PHP
-- 📱 Flutter
-- ⚡ REST API Development
-- 🤖 Artificial Intelligence
-- 🐳 Docker & Linux
-- ☁️ Cloud Deployment
+> Good software is simple to read, predictable to run, and pleasant to use.
 
 ---
 
-## 🛠 Tech Stack
+## Quick Facts
 
-### Languages
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### Frameworks
-
-![Laravel](https://img.shields.io/badge/Laravel-F9322C?style=for-the-badge&logo=laravel&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
-
-### Database
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2497ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+|  |  |
+|:---|:---|
+| **Location** | Indonesia |
+| **Role** | Fullstack Developer |
+| **Focus** | Web applications, mobile apps, REST APIs |
+| **Currently learning** | System design and cloud deployment |
+| **Open to** | Freelance, collaboration, open source |
 
 ---
 
-## 🌱 Current Goals
+## Tech Stack
 
-- 🚀 Build scalable Laravel applications
-- 📱 Create high-quality Flutter apps
-- 🤖 Learn AI Engineering
-- 🌍 Contribute more to Open Source
-- 💼 Develop SaaS products
-
----
-
-## 📫 Connect with Me
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/mirzha99/">
-    <img src="https://skillicons.dev/icons?i=linkedin" height="50"/>
-  </a>
-  <a href="https://www.instagram.com/mirza0799/">
-    <img src="https://skillicons.dev/icons?i=instagram" height="50"/>
-  </a>
-  <a href="https://www.facebook.com/zha30">
-    <img src="https://img.icons8.com/color/96/facebook-new.png" height="50"/>
-  </a>
-</p>
+| Category | Technologies |
+|:---|:---|
+| **Languages** | PHP, Dart, JavaScript |
+| **Frameworks** | Laravel, Flutter, Bootstrap |
+| **Databases** | MySQL, MariaDB, Firebase |
+| **Tools** | Git, Docker, Linux, VS Code |
 
 ---
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! ⭐
-  <br>
-  <i>Let's build something amazing together.</i>
-</p>
+## What I'm Working Toward
+
+- Building Laravel applications that scale cleanly
+- Shipping polished Flutter apps
+- Strengthening backend architecture and system design
+- Contributing more to open source
+- Turning ideas into SaaS products
+
+---
+
+## Connect
+
+| Platform | Link |
+|:---|:---|
+| **LinkedIn** | [mirzha99](https://www.linkedin.com/in/mirzha99/) |
+| **Instagram** | [mirza0799](https://www.instagram.com/mirza0799/) |
+| **Facebook** | [zha30](https://www.facebook.com/zha30) |
+| **GitHub** | [magomedmirza](https://github.com/magomedmirza) |
+
+---
+
+<div align="center">
+
+*Thanks for stopping by. Let's build something worth using.*
+
+</div>
