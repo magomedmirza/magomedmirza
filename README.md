@@ -60,27 +60,6 @@ I'm a **Fullstack Developer** from **Indonesia** 🇮🇩 who enjoys building mo
 
 ---
 
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=magomedmirza&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=magomedmirza&layout=compact&theme=tokyonight&hide_border=true"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=magomedmirza&theme=tokyonight&hide_border=true"/>
-</p>
-
----
-
-## 🏆 GitHub Trophy
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=magomedmirza&theme=tokyonight&column=7&margin-w=10&margin-h=10"/>
-</p>
-
----
-
 ## 🌱 Current Goals
 
 - 🚀 Build scalable Laravel applications
