@@ -73,7 +73,7 @@ I'm a **Fullstack Developer** from **Indonesia** 🇮🇩 who enjoys building mo
 ## 📫 Connect with Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/magomedmirza">
+  <a href="https://www.linkedin.com/in/mirzha99/">
     <img src="https://skillicons.dev/icons?i=linkedin" height="50"/>
   </a>
   <a href="https://www.instagram.com/mirza0799/">
